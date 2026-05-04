@@ -1,0 +1,139 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Suisse International",
+      "role": "heading"
+    },
+    {
+      "family": "ABC Monument Grotesk Mono",
+      "role": "body"
+    },
+    {
+      "family": "Nunito Sans",
+      "role": "body"
+    }
+  ],
+  "colors": {
+    "primary": "#7E4D1F",
+    "secondary": "#6D7588",
+    "accent": "#0042E4",
+    "background": "#fff",
+    "textPrimary": "#333333",
+    "link": "#0042E4"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "ABC Monument Grotesk Mono",
+      "heading": "Suisse International"
+    },
+    "fontStacks": {
+      "heading": [
+        "Instrument Serif"
+      ],
+      "body": [
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji"
+      ],
+      "paragraph": [
+        "ABC Monument Grotesk Mono"
+      ]
+    },
+    "fontSizes": {
+      "h1": "55px",
+      "h2": "55px",
+      "body": "12px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "8px"
+  },
+  "components": {
+    "buttonPrimary": {
+      "background": "#000000",
+      "textColor": "#FFFFFF",
+      "borderRadius": "1000px",
+      "borderRadiusCorners": {
+        "topLeft": "1000px",
+        "topRight": "1000px",
+        "bottomRight": "1000px",
+        "bottomLeft": "1000px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#FFFFFF",
+      "textColor": "#000000",
+      "borderRadius": "1000px",
+      "borderRadiusCorners": {
+        "topLeft": "1000px",
+        "topRight": "1000px",
+        "bottomRight": "1000px",
+        "bottomLeft": "1000px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.png",
+    "favicon": "File saved at: attached_assets/favicon.png",
+    "ogImage": "http://davidprotein.com/cdn/shop/files/Group_524_4.png?v=1772494261",
+    "logoHref": "File saved at: attached_assets/logoHref.html",
+    "logoAlt": "Brand name \"David\" in white text on a transparent background"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and matches the brand name 'David Protein'.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 2,
+      "text": "Shop now",
+      "reasoning": "Button #1 'Shop now' is likely the primary CTA due to its straightforward, action-oriented text and prominent placement. It uses a dark background (#000000), which contrasts well with the white text, making it stand out."
+    },
+    "secondary": {
+      "index": 18,
+      "text": "Shop best sellers",
+      "reasoning": "Button #4 'Shop best sellers' is selected as the secondary CTA. It has a different background color (#FFFFFF) and offers a related but less immediate action compared to the primary button."
+    },
+    "confidence": 0.9
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "medium",
+    "targetAudience": "health-conscious consumers"
+  },
+  "designSystem": {
+    "framework": "tailwind",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.9,
+    "colors": 0.9,
+    "overall": 0.9
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 0,
+        "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and matches the brand name 'David Protein'.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ImpactAlpha"
+version = "1.0.0"
+id = "artifacts/impact-alpha"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 8082
+
+[services.development]
+run = "pnpm --filter @workspace/impact-alpha run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/impact-alpha", "run", "build" ]
+publicDir = "artifacts/impact-alpha/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "8082"
+BASE_PATH = "/"

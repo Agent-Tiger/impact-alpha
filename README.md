@@ -1,3 +1,0 @@
-# ImpactAlpha
-
-Impact investing platform.

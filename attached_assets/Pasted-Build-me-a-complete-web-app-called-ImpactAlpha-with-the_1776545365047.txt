@@ -1,0 +1,73 @@
+Build me a complete web app called ImpactAlpha with the tagline "Maximize the real-world impact of every dollar you give." Use React with a clean, modern design. Dark green (#1a4731) and white as the primary color scheme, with gold (#c9a84c) as an accent. Use Google Fonts — Playfair Display for headings and Inter for body text.
+The app has 4 pages with a persistent navbar:
+
+PAGE 1 — Landing Page
+Hero section with the headline: "Most people think the best charities are 1.5× better than average. Experts say it's 100×." with a subheading explaining that ImpactAlpha helps you find and allocate to the top 1%.
+Below the hero, show an animated split comparison called "Where does your $100 actually go?" — two side-by-side panels:
+
+Left panel labeled "Typical Charity": An animated vertical bar showing $100 being eaten up from the top by labeled overhead chunks: Admin (24%, red), Fundraising (18%, orange), Overhead (12%, amber). Only the bottom 46% labeled "Programs" is green, and even that has a note "not all reaches beneficiaries." At the bottom show "≈ 1–2 people helped."
+Right panel labeled "ImpactAlpha Pick": The same $100 bar, but 91% is green labeled "Direct impact programs" and only 9% is gray for overhead. At the bottom show "≈ 100 people helped."
+
+Below that, a "Hall of Shame vs Hall of Fame" section — two columns. Hall of Shame shows 3 well-known but inefficient charities (ASPCA, Susan G. Komen, Wounded Warrior Project) with their overhead %, cost per outcome, and a red inefficiency badge. Hall of Fame shows Against Malaria Foundation, GiveDirectly, and Helen Keller International with their SROI scores and green badges.
+Below that, a "The Numbers Are Shocking" stats bar with 3 animated count-up stats:
+
+"100×" — how much better the best charities are vs average (source: expert consensus)
+"1.5×" — what the average donor thinks the difference is
+"$3,500" — estimated cost per life saved at top charities vs "$147,000" at average
+
+CTA button at bottom: "Find High-Impact Charities"
+
+PAGE 2 — Charity Explorer
+A searchable, filterable grid of charity cards. Include a search bar and filter buttons for cause areas: Global Health, Food Security, Education, Climate, Animal Welfare, Cash Transfers.
+Pull charity data from a local charities.json file. Each card shows:
+
+Charity name and logo placeholder (colored initial circle)
+Cause area tag
+SROI Score out of 10 (large, prominent number)
+Cost per outcome (e.g. "$4,500 per life saved")
+Overhead % (program spend ratio)
+Confidence level badge: High / Medium / Estimated
+One-line impact description
+A colored bar showing program spend vs overhead visually
+"View Details" button that opens a modal with more info including the reasoning behind the score
+
+Cards are sorted by SROI score descending by default. Add a sort toggle for: Highest Impact, Lowest Overhead, Most Evidence.
+Include at least 25 charities in the JSON file with real data. Must include: Against Malaria Foundation, GiveDirectly, Helen Keller International, Malaria Consortium, New Incentives, Evidence Action, Deworm the World, StrongMinds, GiveWell, Doctors Without Borders, UNICEF, Red Cross, ASPCA, Susan G. Komen, Wounded Warrior Project, Feeding America, Salvation Army, World Wildlife Fund, Oxfam, Save the Children, Direct Relief, Action Against Hunger, PATH, Living Goods, and Pratham.
+For each charity include: name, cause area, sroi_score (out of 10), cost_per_outcome (string), overhead_pct, program_spend_pct, confidence level, impact_description, short_reasoning, annual_budget, beneficiaries_per_year.
+
+PAGE 3 — Donation Allocator
+A two-step interactive tool.
+Step 1: User inputs a dollar amount (slider from $10 to $10,000 plus a manual input field) and selects cause areas they care about via toggleable pill buttons. Optional: a "surprise me" toggle that ignores preferences and goes purely by SROI.
+Step 2: After clicking "Calculate My Impact," show an animated results panel:
+
+A donut chart showing the recommended allocation breakdown
+A list of 3–4 recommended charities with the allocated dollar amount, what it buys (e.g. "$50 → protects 12 children from malaria for a year"), and the SROI score
+A bold "Impact Summary" box showing: "With average giving, your $X helps approximately Y people. With ImpactAlpha, it helps approximately Z people." — where Z is calculated as roughly 50–100× Y, animated counting up
+A "Compare to Random Charity" button that shows a side-by-side of what the same money would do at a low-rated charity
+Allocation logic: weight charities by SROI score filtered by selected cause areas, distribute proportionally among top 3–4
+
+Below the results, show a shareable "Impact Card" — a visually styled card the user can screenshot that says "I'm giving $X to maximize impact. My donation will help approximately Z people. Powered by ImpactAlpha."
+
+PAGE 4 — About / The Research
+A clean editorial page explaining:
+
+The research behind the 100× claim (cite Caviola et al. 2023, Happier Lives Institute World Happiness Report 2025, Giving What We Can, Our World in Data)
+How ImpactAlpha calculates SROI scores: a composite of cost-per-outcome (60% weight, sourced from GiveWell and published RCTs), program spend ratio (25% weight, from IRS 990s and Charity Navigator), and evidence quality/confidence (15% weight)
+A timeline of the effective altruism and effective giving movement
+FAQ section: "Is overhead always bad?" (answer: no, but it's a signal), "How often are scores updated?", "Why aren't all charities listed?"
+Credits and data sources
+
+
+TECHNICAL REQUIREMENTS:
+
+Store all charity data in /src/data/charities.json
+Use React Router for navigation
+Use Recharts for the donut chart on the allocator page
+All animations using CSS transitions and keyframes — no external animation libraries needed
+The money flow comparison on the landing page should animate automatically on scroll into view using an Intersection Observer
+The stats count up when scrolled into view
+Mobile responsive — works on phone screens
+The navbar should highlight the active page
+Add a footer with: "Data sourced from GiveWell, Charity Navigator, and published academic research. ImpactAlpha scores are estimates, not financial advice."
+
+Make it look genuinely polished and professional — this is being demoed at a hackathon and needs to impress judges.
