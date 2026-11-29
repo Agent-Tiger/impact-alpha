@@ -21,7 +21,7 @@ pnpm install
 pnpm --filter ./artifacts/impact-alpha run dev
 ```
 
-The Vite config may expect `PORT` and `BASE_PATH` to be set outside Replit.
+Set `PORT` or `BASE_PATH` to change where it is served.
 
 ## Author
 
