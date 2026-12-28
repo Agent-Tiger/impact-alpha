@@ -2,6 +2,8 @@
 
 Most donors assume charities differ a little in how much good they do. The evidence says the gap can be very large. ImpactAlpha makes that gap visible and helps you act on it.
 
+![ImpactAlpha home page](docs/screenshot.jpg)
+
 ## Features
 
 - **Charity explorer:** search and compare 38 charities by cost per outcome, evidence confidence, overhead and program spend, with the reasoning behind each rating.
